@@ -1,0 +1,123 @@
+/* Contenedor principal de tickets */
+.tickets-section {
+  padding: 25px;
+  background: #f5f7fb;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-height: 100vh;
+}
+
+/* Título */
+.tickets-section h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #333;
+}
+
+/* Formulario de tickets */
+.tickets-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  align-items: center;
+}
+
+.tickets-form input {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  flex: 1 1 150px;
+  transition: all 0.3s ease;
+}
+
+.tickets-form input:focus {
+  border-color: #6a11cb;
+  box-shadow: 0 0 0 3px rgba(106, 17, 203, 0.15);
+  outline: none;
+}
+
+/* Botón de guardar/crear */
+.tickets-form button {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tickets-form button:hover:enabled {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.tickets-form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Lista de tickets */
+.tickets-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Tarjeta de ticket */
+.tickets-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tickets-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Botones de acción */
+.tickets-btn {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.tickets-btn-edit {
+  background: linear-gradient(135deg, #2196f3, #6a11cb);
+}
+
+.tickets-btn-edit:hover {
+  background: linear-gradient(135deg, #6a11cb, #2196f3);
+}
+
+.tickets-btn-delete {
+  background: linear-gradient(135deg, #f44336, #ff416c);
+  margin-left: 8px;
+}
+
+.tickets-btn-delete:hover {
+  background: linear-gradient(135deg, #ff416c, #f44336);
+}

@@ -1,0 +1,51 @@
+.usuarios-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.usuarios-item {
+  display: grid;
+  grid-template-columns: 2fr 3fr 1fr auto; /* nombre | email | rol | acciones */
+  align-items: center;
+  background: #fff;
+  padding: 12px 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+
+.usuarios-item:hover {
+  transform: translateY(-2px);
+}
+
+.usuario-name {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.usuario-email {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.usuario-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+/* Colores por rol */
+.usuario-badge.admin { background-color: #e74c3c; }
+.usuario-badge.vendedor { background-color: #3498db; }
+.usuario-badge.cliente { background-color: #2ecc71; }
+
+.usuarios-actions {
+  display: flex;
+  gap: 8px;
+}

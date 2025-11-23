@@ -1,0 +1,37 @@
+/* Contenedor principal de eventos */
+.eventos-section {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  background: linear-gradient(135deg, #f5f6fa, #e8ebf0);
+  min-height: 100vh;
+  transition: background 0.3s ease;
+}
+
+/* Botón de crear evento */
+.btn-crear {
+  align-self: flex-start;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.btn-crear:hover {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Botón activo o enfocado */
+.btn-crear:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(98, 0, 238, 0.3);
+}

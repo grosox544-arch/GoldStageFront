@@ -1,0 +1,46 @@
+.perfil-section {
+  padding: 20px;
+  background: #f5f6fa;
+  border-radius: 12px;
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+.perfil-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.perfil-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+}
+
+.perfil-form input {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  margin-top: 4px;
+}
+
+.perfil-form button {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: none;
+  background: #2e86de;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.perfil-form button:hover {
+  background: #1b4f72;
+}
+
+.error {
+  color: red;
+}
